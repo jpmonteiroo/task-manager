@@ -129,7 +129,8 @@ Consultas de projeto, tarefa, comentário e evento partem do usuário autenticad
 
 O navegador acessa a SPA React, que se comunica por JSON com a API Rails:
 
-![Visão geral da arquitetura do Task Manager](docs/images/architecture-overview.png)
+## Visão geral da arquitetura
+<img width="1536" height="1024" alt="arquitetura" src="https://github.com/user-attachments/assets/8cb36f14-d01e-4c2c-85fa-db4708f8552e" />
 
 ```text
 Navegador
