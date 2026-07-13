@@ -1,0 +1,27 @@
+# Local AI agent configuration
+.agents/
+.codex/
+AGENTS.md
+**/AGENTS.md
+
+# Editors and local tooling
+.ruby-lsp/
+**/.ruby-lsp/
+.vscode/
+.idea/
+.DS_Store
+
+# Dependencies and generated builds
+**/node_modules/
+frontend/dist/
+
+# Runtime and local-only data
+**/.env
+**/.env.*
+!**/.env.example
+backend/log/*
+!backend/log/.keep
+backend/tmp/*
+!backend/tmp/.keep
+backend/storage/*
+!backend/storage/.keep
