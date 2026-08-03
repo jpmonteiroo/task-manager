@@ -8,7 +8,7 @@ module Api
       end
 
       def create
-        comment = TaskComments::Create.new(
+        comment = Tasks::Comments::Create.new(
           task: @task,
           user: current_user,
           body: params.require(:comment).require(:body)

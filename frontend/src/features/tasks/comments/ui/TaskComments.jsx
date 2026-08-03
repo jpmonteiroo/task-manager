@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Button } from "../../../shared/components/Button";
+import { Button } from "../../../../shared/components/Button";
 
 export function TaskComments({ comments, isLoading, isSending, onAdd }) {
   const [body, setBody] = useState("");

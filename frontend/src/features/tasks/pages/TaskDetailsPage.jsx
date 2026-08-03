@@ -10,8 +10,8 @@ import { TaskBadge } from "../ui/TaskBadge";
 import { useUpdateTask } from "../queries/useUpdateTask";
 import { TaskEditModal } from "../ui/TaskEditModal";
 import { Button } from "../../../shared/components/Button";
-import { useCreateComment, useTaskComments } from "../../comments/queries/useTaskComments";
-import { TaskComments } from "../../comments/ui/TaskComments";
+import { useCreateComment, useTaskComments } from "../comments/queries/useTaskComments";
+import { TaskComments } from "../comments/ui/TaskComments";
 import { useTaskActivities } from "../../activities/queries/useTaskActivities";
 import { TaskActivityHistory } from "../../activities/ui/TaskActivityHistory";
 

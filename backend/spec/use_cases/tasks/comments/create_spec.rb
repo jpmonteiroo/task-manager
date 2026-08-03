@@ -1,6 +1,6 @@
 require "rails_helper"
 
-RSpec.describe TaskComments::Create do
+RSpec.describe Tasks::Comments::Create do
   it "creates a comment and its event" do
     task = create(:task)
     user = task.project.user

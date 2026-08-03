@@ -157,7 +157,7 @@ O backend mantém os controllers enxutos e distribui responsabilidades entre:
 
 - **models**: associações, validações e invariantes persistentes;
 - **domain**: catálogos, política de atribuição e metadados de conclusão;
-- **use cases**: criação, atualização e conclusão de tarefas e criação de comentários;
+- **use cases**: criação, atualização e conclusão de tarefas, incluindo seus comentários;
 - **queries/filters**: composição dos filtros de projetos e tarefas;
 - **services**: gravação padronizada dos eventos de atividade;
 - **serializers**: definição das representações JSON da API.
@@ -166,7 +166,7 @@ Operações que alteram uma tarefa e seu histórico utilizam transações. A con
 
 ### Frontend
 
-O frontend é organizado por funcionalidade (`auth`, `projects`, `tasks`, `comments` e `activities`). Cada módulo pode conter:
+O frontend é organizado por funcionalidade (`auth`, `projects`, `tasks` e `activities`). Comentários pertencem ao contexto de `tasks`, pois não existem sem uma tarefa. Cada módulo pode conter:
 
 - entidades e fábricas de domínio;
 - casos de uso;
@@ -424,7 +424,7 @@ tech-tasks/
 └── frontend/
     ├── src/
     │   ├── app/                   # Rotas e composição de dependências
-    │   ├── features/              # Auth, projetos, tarefas, comentários e atividades
+    │   ├── features/              # Auth, projetos, tarefas (com comentários) e atividades
     │   └── shared/                # Cliente HTTP, providers e componentes reutilizáveis
     ├── index.html
     ├── package.json
